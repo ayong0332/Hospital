@@ -1,0 +1,298 @@
+table {
+    border-collapse: collapse;
+    text-align: center;
+
+    /* margin-left: 15px; */
+    margin: 0 auto;
+    font-size: 20px;
+}
+
+table td,
+table th {
+    border: 1px solid #cad9ea;
+    color: #666;
+    height: 25px;
+    padding: 0 8px;
+}
+
+table th {
+    background-color: #CCE8EB;
+    /* width: 100px; */
+
+}
+
+table tr:nth-child(odd) {
+    background: #fff;
+}
+
+table tr:nth-child(even) {
+    background: #F5FAFA;
+    color: blueviolet;
+}
+
+table tr:nth-child(10n+1) {
+    background: #ffcefd;
+    color: blueviolet;
+}
+
+table tr:nth-child(10n+6) {
+    background: #cae7f8;
+    color: blueviolet;
+}
+
+table tr:nth-child(1) {
+    position: sticky;
+    top: 110px;
+    /* top:0px; */
+}
+
+p {
+    font-size: 20px;
+    color: black;
+    text-indent: 0px;
+}
+
+body {
+    background: rgb(205, 221, 238);
+    margin-top: 0px;
+}
+
+.box1 {
+    text-indent: 2em;
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+}
+
+/* 状态一: 未被访问过的链接 */
+a:link {
+    text-decoration: none;
+    color: #000;
+}
+
+/* 状态二: 已经访问过的链接 */
+a:visited {
+    text-decoration: none;
+    color: blueviolet;
+}
+
+/* 状态三: 鼠标划过(停留)的链接(默认红色) */
+a:hover {
+    text-decoration: none;
+    color: red;
+}
+
+/* 状态四: 被点击的链接 */
+a:active {
+    text-decoration: none;
+    color: blueviolet;
+}
+
+#content {
+    position: fixed;
+    background-color: rgb(205, 221, 238);
+    border: 1px solid red;
+}
+
+td:hover {
+    color: rgb(254, 1, 195);
+}
+
+/* table tr{
+    transition: all 0.1s;
+} */
+
+table tr:hover {
+    background: aquamarine;
+    /* transform: translate(0,-1px);
+    transform: scale(1.01); */
+}
+
+div#content {
+    padding: 0 30px;
+    border-radius: 15;
+    border-radius: 15ch;
+    width: 95%;
+
+
+}
+
+div.title {
+    display: inline-block;
+    padding: 5px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 1px solid green;
+    text-align: center;
+    line-height: 50px;
+    font-size: larger;
+}
+
+div.title1 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #EEE8EB;
+    text-align: center;
+
+}
+
+div.title1 div {
+    display: inline-block;
+    margin: 5px;
+    width: 50px;
+    height: 50px;
+    border: 3px solid green;
+    border-radius: 100px;
+    line-height: 44px;
+    font-size: 25px;
+    font-weight: 700;
+    text-align: center;
+}
+
+div#log {
+    display: inline-block;
+    height: 60px;
+}
+
+div#log img {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 60px;
+}
+
+div#first {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 110px;
+    overflow: hidden;
+}
+
+div#two {
+    position: fixed;
+    top: 60px;
+    margin: 0 auto;
+    margin-left: 181px;
+    display: block;
+    /* width: 1240px; */
+    height: 51px;
+    width: 100%;
+    text-align: left;
+    background-color: #F5FAFA;
+}
+
+#two span {
+    /* float: left; */
+    margin-left: 30px;
+    display: inline-block;
+    width: 200px;
+    height: 50px;
+    background-color: #EEeEEE;
+    border: 1px solid skyblue;
+    border-radius: 30px;
+
+    font-size: 20px;
+    line-height: 48px;
+    text-align: center;
+}
+
+#two span i {
+    display: inline-block;
+    transform: translateY(3px);
+}
+
+#two span:hover {
+    background-color: #efc5ef;
+    color: #0494d3;
+}
+
+
+
+#three {
+    position: fixed;
+    top: 60px;
+    left: 0;
+    width: 180px;
+    /* height: 500px; */
+    /* background-color:#F5FAFA; */
+}
+
+#three div {
+    margin: 10px;
+    width: 150px;
+    height: 40px;
+    background-color: #f5fafa;
+    border: 1px solid skyblue;
+    border-radius: 30px;
+    text-align: center;
+    line-height: 40px;
+}
+
+#three div:hover {
+    background-color: #f2e7ca;
+    /* background-color: pink; */
+    /* color: #f2e7ca; */
+}
+
+.wrapper::before {
+    content: '';
+    display: block;
+    height: 110px;
+}
+
+.wrapper input {
+    font-size: 20px;
+    vertical-align: middle;
+    line-height: 30px;
+    border-radius: 20px;
+    border: 1px solid #aaa;
+    padding: 0 20px;
+    width: 100px;
+}
+
+input:hover {
+    outline: none;
+    border-color: greenyellow;
+}
+
+
+input:focus {
+    outline: none;
+    border-radius: 20px;
+    border: 2px solid #f0f;
+}
+
+[name] {
+    display: inline-block;
+}
+
+label {
+    display: inline-block;
+    padding-left: 20px;
+    width: 150px;
+    vertical-align: middle;
+    line-height: 50px;
+    height: 50px;
+    text-align: left;
+}
+
+.back1 {
+    background-color: #efc5ef !important;
+    color: #0494d3;
+}
+
+.back2 {
+    background-color: #f2e7ca !important;
+    color: #0494d3;
+}
+
+.back3 {
+    background-color: #dcb8e1 !important;
+    color: #0494d3;
+}
